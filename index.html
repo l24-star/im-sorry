@@ -3,118 +3,72 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#170b25">
-<title>كلمة من القلب ❤️</title>
+<meta name="theme-color" content="#14091f">
+<title>I'm Sorry ❤️</title>
 <style>
-:root{--pink:#ffb8d2;--gold:#ffe8a3;--ink:#170b25}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;overflow-x:hidden;color:#fff;font-family:Tahoma,Arial,sans-serif;
-background:radial-gradient(ellipse at 15% 15%,#71345d 0,transparent 35%),radial-gradient(ellipse at 85% 80%,#432b75 0,transparent 40%),linear-gradient(135deg,#10091e,#28112e 55%,#160d29)}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.25;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:42px 42px;animation:stars 18s linear infinite}
+:root{--pink:#ffb8d2;--gold:#ffe8a3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:#fff;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(ellipse at 15% 15%,#71345d 0,transparent 35%),radial-gradient(ellipse at 85% 80%,#432b75 0,transparent 40%),linear-gradient(135deg,#10091e,#28112e 55%,#160d29)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.3;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:42px 42px;animation:stars 18s linear infinite}
 @keyframes stars{to{background-position:120px -180px}}
-#sky,.sparkles{position:fixed;inset:0;pointer-events:none;overflow:hidden}
-.light{position:absolute;width:230px;height:230px;border-radius:50%;filter:blur(65px);opacity:.22;animation:float 9s ease-in-out infinite alternate}
+#sky,#particles{position:fixed;inset:0;pointer-events:none;overflow:hidden}#sky{z-index:0}
+.light{position:absolute;width:260px;height:260px;border-radius:50%;filter:blur(70px);opacity:.25;animation:float 8s ease-in-out infinite alternate}
 .light.one{background:#ff65b2;top:5%;left:-70px}.light.two{background:#7b6cff;right:-80px;bottom:5%;animation-delay:-4s}
 @keyframes float{to{transform:translate(45px,-35px) scale(1.25)}}
 .wrap{position:relative;z-index:2;min-height:100vh;display:grid;place-items:center;padding:28px 16px}
-.page{width:min(760px,100%);min-height:590px;padding:clamp(26px,6vw,58px);border:1px solid #ffffff30;border-radius:32px;
-background:linear-gradient(145deg,#ffffff19,#ffffff08);backdrop-filter:blur(18px);box-shadow:0 25px 100px #0007, inset 0 1px #ffffff30;
-display:none;align-items:center;justify-content:center;flex-direction:column;text-align:center;gap:23px;position:relative;overflow:hidden}
-.page.active{display:flex;animation:appear 1s cubic-bezier(.2,.8,.2,1) both}
-@keyframes appear{from{opacity:0;transform:translateY(35px) scale(.96);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+.page{width:min(760px,100%);min-height:590px;padding:clamp(26px,6vw,58px);border:1px solid #ffffff35;border-radius:32px;background:linear-gradient(145deg,#ffffff1d,#ffffff08);backdrop-filter:blur(18px);box-shadow:0 25px 100px #0007,inset 0 1px #ffffff30;display:none;align-items:center;justify-content:center;flex-direction:column;text-align:center;gap:23px;position:relative;overflow:hidden}
+.page.active{display:flex;animation:pageIn 1.15s cubic-bezier(.16,1,.3,1) both}
+@keyframes pageIn{0%{opacity:0;transform:translateY(90px) scale(.88) rotateX(9deg);filter:blur(14px)}55%{opacity:1;filter:blur(0)}78%{transform:translateY(-7px) scale(1.015)}100%{opacity:1;transform:none;filter:none}}
 .page:before{content:"";position:absolute;inset:-80%;background:conic-gradient(from 0deg,transparent,#ffb8d233,transparent,#ffe8a322,transparent);animation:spin 18s linear infinite;pointer-events:none}
-@keyframes spin{to{transform:rotate(360deg)}}
-.page>*{position:relative;z-index:1}
+@keyframes spin{to{transform:rotate(360deg)}}.page>*{position:relative;z-index:1}
 h1{font-size:clamp(2rem,7vw,3.5rem);line-height:1.45;margin:0;color:#ffe0ed;text-shadow:0 0 18px #ff7eb6a8,0 0 45px #ff7eb655}
 p{font-size:clamp(1.08rem,3vw,1.28rem);line-height:2.15;margin:0;color:#fff1f7}
 .sub{font-size:.98rem;color:#f6cfe0}
-button{border:1px solid #fff8;border-radius:999px;padding:15px 32px;font-size:1.05rem;font-weight:bold;cursor:pointer;color:#45172e;background:linear-gradient(110deg,#ffe4ee,#ffc3da,#ffe8a3);box-shadow:0 0 22px #ff9dc766,0 8px 25px #0004;transition:.25s}
-button:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 0 38px #ff9dc7aa}
+button{border:1px solid #fff9;border-radius:999px;padding:15px 32px;font-size:1.05rem;font-weight:bold;cursor:pointer;color:#45172e;background:linear-gradient(110deg,#ffe4ee,#ffc3da,#ffe8a3);box-shadow:0 0 22px #ff9dc766,0 8px 25px #0004;transition:.25s}
+button:hover{transform:translateY(-4px) scale(1.05);box-shadow:0 0 38px #ff9dc7aa}button:active{transform:scale(.96)}
 .heart{font-size:clamp(3.5rem,12vw,6rem);filter:drop-shadow(0 0 22px #ff6cae);animation:heartbeat 1.45s infinite}
 @keyframes heartbeat{0%,100%{transform:scale(1)}14%{transform:scale(1.16)}28%{transform:scale(1)}42%{transform:scale(1.1)}}
 .orbit{width:150px;height:150px;border:1px solid #ffc5dc88;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 45px #ff83bd44;animation:orbit 12s linear infinite}
-@keyframes orbit{to{transform:rotate(360deg)}}
-.orbit span{animation:orbit 12s linear infinite reverse}
-audio{width:min(440px,100%);filter:drop-shadow(0 0 12px #ff9dc755)}
-.musicbox{width:min(500px,100%);padding:17px;border-radius:20px;border:1px solid #ffffff30;background:#ffffff0c}
-.musicbox p{font-size:.95rem;margin-bottom:10px}
+.orbit span{animation:orbit 12s linear infinite reverse}@keyframes orbit{to{transform:rotate(360deg)}}
 .badge{letter-spacing:3px;font-size:.78rem;color:var(--gold);text-shadow:0 0 15px #ffe8a3}
 .divider{width:100px;height:2px;background:linear-gradient(90deg,transparent,#ffd6e7,transparent);box-shadow:0 0 15px #ffd6e7}
-#particles{position:fixed;inset:0;pointer-events:none;z-index:5}
-.floating{position:absolute;bottom:-40px;opacity:0;animation:rise linear forwards;text-shadow:0 0 15px currentColor}
-@keyframes rise{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:.85}85%{opacity:.7}100%{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+.musicbox{width:min(500px,100%);padding:17px;border-radius:20px;border:1px solid #ffffff30;background:#ffffff0c}
+.musicbox p{font-size:.95rem;margin-bottom:10px}#music{width:min(440px,100%);height:36px;accent-color:#ffb8d2}
 .footer{color:#e9c4d7;font-size:.8rem;opacity:.8}
+#flash{position:fixed;inset:0;background:radial-gradient(circle,#fff8 0,#ffb8d277 18%,transparent 68%);opacity:0;pointer-events:none;z-index:7}
+#flash.burst{animation:flash .9s ease-out}@keyframes flash{0%{opacity:0;transform:scale(.25)}25%{opacity:.9}100%{opacity:0;transform:scale(1.8)}}
+#particles{z-index:8}.floating{position:absolute;bottom:-45px;opacity:0;animation:rise linear forwards;text-shadow:0 0 15px currentColor}
+@keyframes rise{0%{transform:translateY(0) rotate(0) scale(.5);opacity:0}12%{opacity:.9}85%{opacity:.7}100%{transform:translateY(-115vh) rotate(45deg) scale(1.3);opacity:0}}
 @media(max-width:520px){.page{min-height:560px;border-radius:24px}.page p{line-height:2}.wrap{padding:14px}}
 </style>
 </head>
 <body>
-<div id="sky"><div class="light one"></div><div class="light two"></div></div>
-<div id="particles"></div>
+<div id="sky"><div class="light one"></div><div class="light two"></div></div><div id="flash"></div><div id="particles"></div>
+<audio id="music" preload="auto" loop><source src="song.mp3" type="audio/mpeg"></audio>
 <main class="wrap">
 <section class="page active" id="first">
-  <div class="badge">A LITTLE MESSAGE FROM MY HEART</div>
-  <div class="orbit"><span class="heart">♡</span></div>
-  <h1>عندي كلمة نحب نقولهالك...</h1>
-  <div class="divider"></div>
-  <p>قبل ما تمشي، خذيلك لحظة صغيرة.<br>ثم انزلي على الزر واكتشفي اللي مخبّيه قلبي ❤️</p>
-  <button onclick="showSecond()">انزلي هنا ✨</button>
-  <span class="sub">كل تفصيلة معمولة بكل إحساس</span>
-  <div class="footer">♡ من القلب للقلب ♡</div>
+<div class="badge">A LITTLE MESSAGE FROM MY HEART</div><div class="orbit"><span class="heart">♡</span></div>
+<h1>عندي كلمة نحب نقولهالك...</h1><div class="divider"></div>
+<p>قبل ما تمشي، خذيلك لحظة صغيرة.<br>ثم انزلي على الزر واكتشفي اللي مخبّيه قلبي ❤️</p>
+<button id="enterButton" onclick="showSecond()">انزلي هنا ✨</button>
+<span class="sub">كل تفصيلة معمولة بكل إحساس</span><div class="footer">♡ من القلب للقلب ♡</div>
 </section>
-
 <section class="page" id="second">
-  <div class="badge">PLEASE READ THIS WITH YOUR HEART</div>
-  <div class="heart">❤️</div>
-  <h1>سامحيني...</h1>
-  <div class="divider"></div>
-  <p>
-    نحب نطلب منك السماح من قلبي. نعرف اللي يمكن كلامي ولا تصرفاتي وجّعوك،
-    وما نحبّش نكون سبب في حزنك. ما نيش نكتبلك باش نبرّر روحي،
-    أما باش نقلك إني نادم على كل حاجة خلاتك تتقلّق مني.
-    إنت إنسانة عزيزة عليّا، ومشاعرك تهمّني برشا.
-    نتمنّى تعطيني فرصة نصلّح اللي صار، ونوريك بأفعالي موش كان بكلامي
-    اللي تعلّمت من الغلطة. ما نطلبش منك تنسى في لحظة،
-    نطلب كان تسامحيني وقت اللي تكوني مستعدّة.
-    وجودك غالي، ونتمنّى ديما نشوفك فرحانة ومرتاحة. ❤️
-  </p>
-  <div class="musicbox">
-    <p>🎧 خلي الأغنية تحكي شوية من اللي في قلبي</p>
-    <audio controls preload="metadata">
-      <source src="song.mp3" type="audio/mpeg">
-      متصفحك لا يدعم تشغيل الصوت.
-    </audio>
-  </div>
-  <button onclick="showFirst()">نرجع للبداية ♡</button>
-  <div class="footer">بكل صدق، ومن غير تبرير...</div>
-</section>
-</main>
+<div class="badge">PLEASE READ THIS WITH YOUR HEART</div><div class="heart">❤️</div><h1>سامحيني...</h1><div class="divider"></div>
+<p>نحب نطلب منك السماح من قلبي. نعرف اللي يمكن كلامي ولا تصرفاتي وجّعوك، وما نحبّش نكون سبب في حزنك. ما نيش نكتبلك باش نبرّر روحي، أما باش نقلك إني نادم على كل حاجة خلاتك تتقلّق مني. إنت إنسانة عزيزة عليّا، ومشاعرك تهمّني برشا. نتمنّى تعطيني فرصة نصلّح اللي صار، ونوريك بأفعالي موش كان بكلامي اللي تعلّمت من الغلطة. ما نطلبش منك تنسى في لحظة، نطلب كان تسامحيني وقت اللي تكوني مستعدّة. وجودك غالي، ونتمنّى ديما نشوفك فرحانة ومرتاحة. ❤️</p>
+<div class="musicbox"><p>🎧 الأغنية تخدم وحدها وتعاود من جديد ❤️</p><div class="sub" id="musicStatus">الموسيقى تبدأ مع دخولك للرسالة</div><audio id="musicControls" controls preload="none" style="width:100%;margin-top:10px"></audio></div>
+<button onclick="showFirst()">نرجع للبداية ♡</button><div class="footer">بكل صدق، ومن غير تبرير...</div>
+</section></main>
 <script>
+const music=document.getElementById('music');
+const controls=document.getElementById('musicControls');
+controls.src='song.mp3';controls.loop=true;
 const particleRoot=document.getElementById('particles');
-const symbols=['❤','♡','✦','✨','⋆'];
-function makeParticle(){
- const el=document.createElement('span');el.className='floating';
- el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
- el.style.left=Math.random()*100+'vw';
- el.style.fontSize=(12+Math.random()*25)+'px';
- el.style.color=['#ffd2e5','#ffe8a3','#e2d8ff'][Math.floor(Math.random()*3)];
- el.style.animationDuration=(7+Math.random()*8)+'s';
- particleRoot.appendChild(el);
- setTimeout(()=>el.remove(),16000);
-}
-setInterval(makeParticle,420);
-function showSecond(){
- document.getElementById('first').classList.remove('active');
- document.getElementById('second').classList.add('active');
- window.scrollTo({top:0,behavior:'smooth'});
- for(let i=0;i<24;i++)setTimeout(makeParticle,i*65);
-}
-function showFirst(){
- const audio=document.querySelector('audio');audio.pause();
- document.getElementById('second').classList.remove('active');
- document.getElementById('first').classList.add('active');
- window.scrollTo({top:0,behavior:'smooth'});
-}
+const symbols=['❤','♡','✦','✨','⋆','💗'];
+function makeParticle(){const el=document.createElement('span');el.className='floating';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];el.style.left=Math.random()*100+'vw';el.style.fontSize=(13+Math.random()*27)+'px';el.style.color=['#ffd2e5','#ffe8a3','#e2d8ff'][Math.floor(Math.random()*3)];el.style.animationDuration=(6+Math.random()*7)+'s';particleRoot.appendChild(el);setTimeout(()=>el.remove(),14000)}
+setInterval(makeParticle,350);
+function transitionFlash(){const f=document.getElementById('flash');f.classList.remove('burst');void f.offsetWidth;f.classList.add('burst');for(let i=0;i<35;i++)setTimeout(makeParticle,i*35)}
+async function showSecond(){document.getElementById('first').classList.remove('active');document.getElementById('second').classList.add('active');transitionFlash();window.scrollTo({top:0,behavior:'smooth'});try{if(music.paused)await music.play();document.getElementById('musicStatus').textContent='🎶 الموسيقى شغّالة وتعاود وحدها';}catch(e){document.getElementById('musicStatus').textContent='إذا ما بداتش الموسيقى، اضغطي تشغيل من المشغّل.';}}
+function showFirst(){document.getElementById('second').classList.remove('active');document.getElementById('first').classList.add('active');transitionFlash();window.scrollTo({top:0,behavior:'smooth'});/* Music intentionally keeps playing. */}
 </script>
-</body>
-</html>
+</body></html>
